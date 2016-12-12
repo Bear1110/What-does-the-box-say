@@ -10,19 +10,17 @@ import java.awt.event.ActionEvent;
  */
 public class MoveAction extends AbstractAction {
     private int direction;
-
     public MoveAction(int dir) {
         direction = dir;
     }
 
-	@Override
-	public void actionPerformed(ActionEvent e) {
-		try {
-			// TODO follow API
-			RealTcpClient.getInstance().inputMoves(0);
-		} catch (Exception e1) {
-			e1.printStackTrace();
-		}
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        try {
+            RealTcpClient.getInstance().inputMoves(direction);
+        } catch (Exception e1) {
+            e1.printStackTrace();
+        }
 
     }
 }
