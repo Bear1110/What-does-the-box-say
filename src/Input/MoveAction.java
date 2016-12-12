@@ -10,7 +10,6 @@ import java.awt.event.ActionEvent;
  */
 public class MoveAction extends AbstractAction {
     private int direction;
-
     public MoveAction(int dir) {
         direction = dir;
     }
