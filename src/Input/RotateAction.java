@@ -11,7 +11,6 @@ import java.awt.event.ActionEvent;
  */
 public class RotateAction extends AbstractAction {
     private int direction;
-    static double degree = 0;
     public RotateAction(int dir) {
         this.direction = dir;
     }
@@ -19,7 +18,7 @@ public class RotateAction extends AbstractAction {
     @Override
     public void actionPerformed(ActionEvent e) {
         try {
-            //RealTcpClient.getInstance().inputMoves(angle);
+           RealTcpClient.getInstance().inputMoves(direction);
         } catch (Exception e1) {
             e1.printStackTrace();
         }
